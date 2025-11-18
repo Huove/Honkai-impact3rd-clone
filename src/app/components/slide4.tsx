@@ -1,17 +1,18 @@
 import React from "react";
 import Navbar from "./navbar";
+import Image from "next/image";
 
 const Slide4 = () => {
   return (
     <div className="relative w-full min-h-screen overflow-hidden flex flex-col items-center justify-center">
-      <img src="/slide_4/bg_2.webp" className="absolute inset-0 w-full h-full object-cover"/>
+      <Image src="/slide_4/bg_2.webp" alt="backgorud" className="absolute inset-0 w-full h-full object-cover"/>
 
         <Navbar />
 
       <div className="relative flex flex-col items-center z-10 pb-15">
-        <img src="/slide_4/text.webp" className="w-230"/>
+        <Image src="/slide_4/text.webp" alt="text" className="w-230"/>
 
-        <img src="/slide_4/bg.webp" className="w-250 max-w-full"/>
+        <Image src="/slide_4/bg.webp" alt="background" className="w-250 max-w-full"/>
 
         <div className="absolute bottom-5 flex justify-between min-w-10/12 px-8">
           <div className="text-center pl-10 pb-1">

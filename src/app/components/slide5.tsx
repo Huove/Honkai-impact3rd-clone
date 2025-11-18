@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 
 import React, { useState } from "react";
 import Navbar from "./navbar";
@@ -24,25 +25,25 @@ const Slide5 = () => {
   return (
     <div className="relative w-full min-h-screen overflow-hidden">
       <div className="absolute w-full min-h-screen overflow-hidden">
-        <img src="/slide_5/bg_2.webp" className="absolute inset-0 w-full h-full object-cover"/>
+        <Image src="/slide_5/bg_2.webp" alt="backgorund" className="absolute inset-0 w-full h-full object-cover"/>
       </div>
 
       <Navbar />
 
       <div className="relative left-1/2 -translate-x-1/2 flex flex-col items-center z-10">
         <div>
-          <img src="/slide_5/text.webp" className="w-230 mt-10" alt="text" />
+          <Image src="/slide_5/text.webp" className="w-230 mt-10" alt="text" />
         </div>
 
         <div className="relative">
-          <img src={content[selected].bg} className="w-270 max-w-full relative -top-10"/>
+          <Image src={content[selected].bg} alt="..." className="w-270 max-w-full relative -top-10"/>
 
           {/* Ellisia */}
-          <img src="/slide_5/ellisia.webp" className={`absolute -left-6 top-35 w-28 cursor-pointer transition-transform 
+          <Image src="/slide_5/ellisia.webp" alt="ellisya" className={`absolute -left-6 top-35 w-28 cursor-pointer transition-transform 
           ${selected === "ellisia" ? "scale-110" : "opacity-70"}`} onClick={() => setSelected("ellisia")}/>
 
           {/* Selee */}
-          <img src="/slide_5/selee.webp" className={`absolute -left-6 top-70 w-28 cursor-pointer transition-transform 
+          <Image src="/slide_5/selee.webp" alt="selee" className={`absolute -left-6 top-70 w-28 cursor-pointer transition-transform 
               ${selected === "selee" ? "scale-110" : "opacity-70"}`} onClick={() => setSelected("selee")}/>
         </div>
 
@@ -55,7 +56,7 @@ const Slide5 = () => {
             {content[selected].title}
           </h2>
 
-          <img src="/slide_3/hiasan.webp" className="w-100 mt-3" alt="hiasan" />
+          <Image src="/slide_3/hiasan.webp" className="w-100 mt-3" alt="hiasan" />
 
           <p className="mt-4 text-gray-700 leading-relaxed text-base" dangerouslySetInnerHTML={{ __html: content[selected].desc }}/>
 

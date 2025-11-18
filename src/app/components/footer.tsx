@@ -1,10 +1,11 @@
 import React from "react";
+import Image from "next/image";
 
 const Footer = () => {
   return (
     <footer className="relative bg-black text-gray-400 py-10 flex flex-col items-center">
       <div className="mb-6">
-        <img src="/footer/logo.webp" className="h-auto w-35" />
+        <Image src="/footer/logo.webp" alt="logo hoyo" className="h-auto w-35" />
       </div>
 
       <nav className="mb-6">
@@ -19,7 +20,7 @@ const Footer = () => {
 
       <div className="mb-4">
         <a href="https://www.hoyoverse.com/id-id/?utm_source=HI3rd&utm_medium=footer" target="blank">
-        <img src="/footer/hoyo.png" className="h-auto w-80" />
+        <Image src="/footer/hoyo.png" alt='logo hoyo' className="h-auto w-80" />
         </a>
       </div>
 

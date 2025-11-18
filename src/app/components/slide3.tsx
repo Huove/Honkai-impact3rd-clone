@@ -1,5 +1,6 @@
 import React from 'react'
 import Navbar from './navbar'
+import Image from "next/image";
 
 const slide3 = () => {
     return (
@@ -13,7 +14,7 @@ const slide3 = () => {
             <Navbar />
 
             <div className='absolute pt-13 pl-65'>
-                <img src="/slide_3/text.webp" className='w-130'/>
+                <Image src="/slide_3/text.webp" alt='text' className='w-130'/>
             </div>
 
             <div className='flex flex-col z-10 relative'>
@@ -26,7 +27,7 @@ const slide3 = () => {
                 </div>
 
                 <div className='pl-78 pt-3'>
-                    <img src="/slide_3/hiasan.webp" className='w-100'/>
+                    <Image src="/slide_3/hiasan.webp" alt='decor' className='w-100'/>
                 </div>
 
                 <div className='text-center pt-3 pr-125'>
@@ -35,7 +36,7 @@ const slide3 = () => {
 
                 <div className='relative flex justify-center pr-125 pt-55'>
                     <a href="https://honkaiimpact3.hoyoverse.com/global/en-us/valkyries" target="blank">
-                    <img src="/slide_3/button.webp" className='w-45 h-auto' />
+                    <Image src="/slide_3/button.webp" alt='button' className='w-45 h-auto' />
                     <span className='absolute inset-0 flex justify-center text-amber-100 font-semibold pr-125 pt-57'>
                         View More
                     </span>
